@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/assistant/page": "app/assistant/page.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/auth/page": "app/auth/page.js",
+  "/detection/page": "app/detection/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/api/auth/register/route": "app/api/auth/register/route.js",
+  "/practice/page": "app/practice/page.js",
+  "/page": "app/page.js",
+  "/library/page": "app/library/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/recommendations/page": "app/recommendations/page.js"
+}
